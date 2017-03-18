@@ -34,3 +34,8 @@ Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
 
 CUHK IE Media lab:<br />
 Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html<br />
+
+Others:<br />
+Openface: https://cmusatyalab.github.io/openface/<br />
+dlib c++: http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html<br />
+Age and gender: http://www.openu.ac.il/home/hassner/projects/cnn_agegender/ https://gist.github.com/GilLevi/c9e99062283c719c03de<br />
