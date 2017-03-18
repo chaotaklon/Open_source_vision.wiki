@@ -5,7 +5,10 @@ Caffe model zoo: https://github.com/BVLC/caffe/wiki/Model-Zoo<br />
 MatConvNet pretrain: http://www.vlfeat.org/matconvnet/pretrained/<br />
 Facebook Hong Kong Deep Learning<br />
 CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html<br />
-CUHK EE Prof. Wang<br />
+CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/<br />
+
+Awesome deep vision:
+YOLO: https://pjreddie.com/darknet/yolo/
 
 MatConvNet pretrain:<br />
 Object detection Fast R-CNN<br />
