@@ -22,6 +22,14 @@ Chinese English dialog: https://github.com/candlewill/Dialog_Corpus<br />
 Google text tokenizer: https://github.com/google/sentencepiece<br />
 FB AI environment: https://github.com/facebookresearch/CommAI-env<br />
 Road Segmentation, Car detection and Street classification: https://github.com/MarvinTeichmann/MultiNet<br />
+Faiss is a library for efficient similarity search and clustering of dense vectors. https://github.com/facebookresearch/faiss<br />
+FB word representations and sentence classification. https://github.com/facebookresearch/fastText<br />
+Generative models: https://github.com/wiseodd/generative-models<br />
+Char2Wav speech synthesis: http://josesotelo.com/speechsynthesis/<br />
+Line drawing colorizer: https://github.com/pfnet/PaintsChainer<br />
+SketchToFace: https://github.com/richliao/SketchToFace<br />
+Chinese OCR: https://deeperic.wordpress.com/2017/02/18/chinese-ocr-tensorflow/ https://github.com/deeperic/SpikeFlow<br />
+Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
 
 
 CUHK IE Media lab:<br />
