@@ -4,7 +4,7 @@ Awesome deep learning: https://github.com/ChristosChristofidis/awesome-deep-lear
 Caffe model zoo: https://github.com/BVLC/caffe/wiki/Model-Zoo<br />
 MatConvNet pretrain: http://www.vlfeat.org/matconvnet/pretrained/<br />
 Facebook Hong Kong Deep Learning<br />
-CUHK IE Media lab<br />
+CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html<br />
 CUHK EE Prof. Wang<br />
 
 MatConvNet pretrain:<br />
