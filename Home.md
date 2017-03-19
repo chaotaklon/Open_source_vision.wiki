@@ -33,7 +33,7 @@ Line drawing colorizer: https://github.com/pfnet/PaintsChainer<br />
 SketchToFace: https://github.com/richliao/SketchToFace<br />
 Chinese OCR: https://deeperic.wordpress.com/2017/02/18/chinese-ocr-tensorflow/ https://github.com/deeperic/SpikeFlow<br />
 Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
-
+Learning to Discover Cross-Domain Relations with GAN: https://github.com/SKTBrain/DiscoGAN<br />
 
 CUHK IE Media lab:<br />
 Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html<br />
