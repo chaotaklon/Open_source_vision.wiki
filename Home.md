@@ -34,6 +34,8 @@ SketchToFace: https://github.com/richliao/SketchToFace<br />
 Chinese OCR: https://deeperic.wordpress.com/2017/02/18/chinese-ocr-tensorflow/ https://github.com/deeperic/SpikeFlow<br />
 Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
 Learning to Discover Cross-Domain Relations with GAN: https://github.com/SKTBrain/DiscoGAN<br />
+Style transfer: https://github.com/xunhuang1995/AdaIN-style<br />
+Chat bot corpus: https://github.com/gunthercox/chatterbot-corpus<br />
 
 CUHK IE Media lab:<br />
 Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html<br />
