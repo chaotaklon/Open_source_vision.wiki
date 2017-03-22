@@ -9,7 +9,7 @@ Facebook Hong Kong Deep Learning<br />
 CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html<br />
 CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/<br />
 
-=========================================================================
+=================================================
 
 Awesome deep vision:<br />
 YOLO: https://pjreddie.com/darknet/yolo/<br />
