@@ -12,7 +12,21 @@ Source:<br />
 =================================================
 
 Awesome deep vision:<br />
-* YOLO: https://pjreddie.com/darknet/yolo/
+* PVANet: Real-time Object Detection: https://github.com/sanghoon/pva-faster-rcnn
+* You only look once(YOLO): https://github.com/pjreddie/darknet https://github.com/thtrieu/darkflow https://pjreddie.com/darknet/yolo/
+* R-FCN: Object Detection via Region-based Fully Convolutional Networks: https://github.com/daijifeng001/R-FCN
+* SSD: Single Shot MultiBox Detector: https://github.com/weiliu89/caffe/tree/ssd
+* Hierarchical Convolutional Features for Visual Tracking: https://github.com/jbhuang0604/CF2
+* Visual Tracking with Fully Convolutional Networks: https://github.com/scott89/FCNT
+* MDNet: Multi-Domain Convolutional Neural Network Tracker: https://github.com/HyeonseobNam/MDNet
+* Deep Networks for Image Super-Resolution with Sparse Prior: http://www.ifp.illinois.edu/~dingliu2/iccv15/
+* Image Colorization: https://github.com/richzhang/colorization
+* Context Encoders: Feature Learning by Inpainting: https://github.com/pathak22/context-encoder
+* Holistically-Nested Edge Detection: https://github.com/s9xie/hed
+* Seed, Expand, Constrain: Three Principles for Weakly-Supervised Image Segmentation: https://github.com/kolesman/SEC
+* Generating images pixel by pixel: https://github.com/kundan2510/pixelCNN
+* iGAN: Interactive Image Generation via Generative Adversarial Networks: https://github.com/junyanz/iGAN
+* neural-style: https://github.com/jcjohnson/neural-style
 
 Caffe model zoo:<br />
 * Berkeley-trained models
