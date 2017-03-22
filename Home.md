@@ -40,6 +40,8 @@ Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
 Learning to Discover Cross-Domain Relations with GAN: https://github.com/SKTBrain/DiscoGAN<br />
 Style transfer: https://github.com/xunhuang1995/AdaIN-style<br />
 Chat bot corpus: https://github.com/gunthercox/chatterbot-corpus<br />
+High-Resolution Image Inpainting: https://github.com/leehomyc/High-Res-Neural-Inpainting<br />
+Deep Learning Book: https://github.com/PaddlePaddle/book/<br />
 
 CUHK IE Media lab:<br />
 Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html<br />
