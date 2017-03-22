@@ -1,3 +1,5 @@
+If you want to add something or become an editor of this page, please send a request to chaotaklon@gmail.com<br />
+
 Source:<br />
 Awesome deep vision: https://github.com/kjw0612/awesome-deep-vision<br />
 Awesome deep learning: https://github.com/ChristosChristofidis/awesome-deep-learning<br />
@@ -7,8 +9,10 @@ Facebook Hong Kong Deep Learning<br />
 CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html<br />
 CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/<br />
 
-Awesome deep vision:
-YOLO: https://pjreddie.com/darknet/yolo/
+=========================================================================
+
+Awesome deep vision:<br />
+YOLO: https://pjreddie.com/darknet/yolo/<br />
 
 MatConvNet pretrain:<br />
 Object detection Fast R-CNN<br />
