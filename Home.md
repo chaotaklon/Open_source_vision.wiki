@@ -1,52 +1,94 @@
-If you want to add something or become an editor of this page, please send a request to chaotaklon@gmail.com<br />
+If you want to add something or become an editor of this page, please send a request to chaotaklon@gmail.com
 
 Source:<br />
-Awesome deep vision: https://github.com/kjw0612/awesome-deep-vision<br />
-Awesome deep learning: https://github.com/ChristosChristofidis/awesome-deep-learning<br />
-Caffe model zoo: https://github.com/BVLC/caffe/wiki/Model-Zoo<br />
-MatConvNet pretrain: http://www.vlfeat.org/matconvnet/pretrained/<br />
-Facebook Hong Kong Deep Learning<br />
-CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html<br />
-CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/<br />
+* Awesome deep vision: https://github.com/kjw0612/awesome-deep-vision
+* Awesome deep learning: https://github.com/ChristosChristofidis/awesome-deep-learning
+* Caffe model zoo: https://github.com/BVLC/caffe/wiki/Model-Zoo
+* MatConvNet pretrain: http://www.vlfeat.org/matconvnet/pretrained/
+* Facebook Hong Kong Deep Learning
+* CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html
+* CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/
 
 =================================================
 
 Awesome deep vision:<br />
-YOLO: https://pjreddie.com/darknet/yolo/<br />
+* YOLO: https://pjreddie.com/darknet/yolo/
+
+Caffe model zoo:<br />
+* Berkeley-trained models
+* Network in Network model
+* Models from the BMVC-2014 paper "Return of the Devil in the Details: Delving Deep into Convolutional Nets"
+* Models used by the VGG team in ILSVRC-2014
+* Places-CNN model from MIT.
+* GoogLeNet GPU implementation from Princeton.
+* Fully Convolutional Networks for Semantic Segmentation (FCNs)
+* CaffeNet fine-tuned for Oxford flowers dataset
+* CNN Models for Salient Object Subitizing.
+* Deep Learning of Binary Hash Codes for Fast Image Retrieval
+* Places_CNDS_models on Scene Recognition
+* Models for Age and Gender Classification.
+* GoogLeNet_cars on car model classification
+* ParseNet: Looking wider to see better
+* SegNet and Bayesian SegNet
+* Conditional Random Fields as Recurrent Neural Networks
+* Holistically-Nested Edge Detection
+* CCNN: Constrained Convolutional Neural Networks for Weakly Supervised Segmentation
+* Emotion Recognition in the Wild via Convolutional Neural Networks and Mapped Binary Patterns
+* Facial Landmark Detection with Tweaked Convolutional Neural Networks
+* Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks
+* ResNets: Deep Residual Networks from MSRA at ImageNet and COCO 2015
+* Pascal VOC 2012 Multilabel Classification Model
+* SqueezeNet: AlexNet-level accuracy with 50x fewer parameters
+* Mixture DCNN
+* CNN Object Proposal Models for Salient Object Detection
+* Deep Hand: How to Train a CNN on 1 Million Hand Images When Your Data Is Continuous and Weakly Labelled
+* Mulimodal Compact Bilinear Pooling for VQA
+* Pose-Aware CNN Models (PAMs) for Face Recognition
+* Learning Structured Sparsity in Deep Neural Networks
+* Neural Activation Constellations: Unsupervised Part Model Discovery with Convolutional Networks
+* Inception-BN full ImageNet model
+* ResFace101: ResNet-101 for Face Recognition
+* DeepYeast
+* ImageNet pre-trained models with batch normalization
+* ResNet-101 for regressing 3D morphable face models (3DMM) from single images
+* Cascaded Fully Convolutional Networks for Biomedical Image Segmentation
+* Deep Networks for Earth Observation
+* Supervised Learning of Semantics-Preserving Hash via Deep Convolutional Neural Networks
+* Striving for Simplicity: The All Convolutional Net
 
 MatConvNet pretrain:<br />
-Object detection Fast R-CNN<br />
-Face recognition VGG-Face<br />
-Semantic segmentation Fully-Convolutional Networks, BVLC FCN, Torr Vision Group FCN-8s<br />
-ImageNet ILSVRC classification ResNet, GoogLeNet, VGG-VD, VGG-S,M,F, Caffe reference model, AlexNet<br />
+* Object detection Fast R-CNN
+* Face recognition VGG-Face
+* Semantic segmentation Fully-Convolutional Networks, BVLC FCN, Torr Vision Group FCN-8s
+* ImageNet ILSVRC classification ResNet, GoogLeNet, VGG-VD, VGG-S,M,F, Caffe reference model, AlexNet
 
 Hong Kong Deep Learning:<br />
-Super resolution: https://github.com/alexjc/neural-enhance<br />
-NewYork Texi data: https://github.com/toddwschneider/nyc-taxi-data<br />
-FB's visualization: https://github.com/facebookresearch/visdom<br />
-AdaptiveAttention: https://github.com/jiasenlu/AdaptiveAttention<br />
-Chinese English dialog: https://github.com/candlewill/Dialog_Corpus<br />
-Google text tokenizer: https://github.com/google/sentencepiece<br />
-FB AI environment: https://github.com/facebookresearch/CommAI-env<br />
-Road Segmentation, Car detection and Street classification: https://github.com/MarvinTeichmann/MultiNet<br />
-Faiss is a library for efficient similarity search and clustering of dense vectors. https://github.com/facebookresearch/faiss<br />
-FB word representations and sentence classification. https://github.com/facebookresearch/fastText<br />
-Generative models: https://github.com/wiseodd/generative-models<br />
-Char2Wav speech synthesis: http://josesotelo.com/speechsynthesis/<br />
-Line drawing colorizer: https://github.com/pfnet/PaintsChainer<br />
-SketchToFace: https://github.com/richliao/SketchToFace<br />
-Chinese OCR: https://deeperic.wordpress.com/2017/02/18/chinese-ocr-tensorflow/ https://github.com/deeperic/SpikeFlow<br />
-Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset<br />
-Learning to Discover Cross-Domain Relations with GAN: https://github.com/SKTBrain/DiscoGAN<br />
-Style transfer: https://github.com/xunhuang1995/AdaIN-style<br />
-Chat bot corpus: https://github.com/gunthercox/chatterbot-corpus<br />
-High-Resolution Image Inpainting: https://github.com/leehomyc/High-Res-Neural-Inpainting<br />
-Deep Learning Book: https://github.com/PaddlePaddle/book/<br />
+* Super resolution: https://github.com/alexjc/neural-enhance
+* NewYork Texi data: https://github.com/toddwschneider/nyc-taxi-data
+* FB's visualization: https://github.com/facebookresearch/visdom
+* AdaptiveAttention: https://github.com/jiasenlu/AdaptiveAttention
+* Chinese English dialog: https://github.com/candlewill/Dialog_Corpus
+* Google text tokenizer: https://github.com/google/sentencepiece
+* FB AI environment: https://github.com/facebookresearch/CommAI-env
+* Road Segmentation, Car detection and Street classification: https://github.com/MarvinTeichmann/MultiNet
+* Faiss is a library for efficient similarity search and clustering of dense vectors. https://github.com/facebookresearch/faiss
+* FB word representations and sentence classification. https://github.com/facebookresearch/fastText
+* Generative models: https://github.com/wiseodd/generative-models
+* Char2Wav speech synthesis: http://josesotelo.com/speechsynthesis/
+* Line drawing colorizer: https://github.com/pfnet/PaintsChainer
+* SketchToFace: https://github.com/richliao/SketchToFace
+* Chinese OCR: https://deeperic.wordpress.com/2017/02/18/chinese-ocr-tensorflow/ https://github.com/deeperic/SpikeFlow
+* Chinese RC dataset: https://github.com/ymcui/Chinese-RC-Dataset
+* Learning to Discover Cross-Domain Relations with GAN: https://github.com/SKTBrain/DiscoGAN
+* Style transfer: https://github.com/xunhuang1995/AdaIN-style
+* Chat bot corpus: https://github.com/gunthercox/chatterbot-corpus
+* High-Resolution Image Inpainting: https://github.com/leehomyc/High-Res-Neural-Inpainting
+* Deep Learning Book: https://github.com/PaddlePaddle/book/
 
 CUHK IE Media lab:<br />
-Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html<br />
+* Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
 
 Others:<br />
-Openface: https://cmusatyalab.github.io/openface/<br />
-dlib c++: http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html<br />
-Age and gender: http://www.openu.ac.il/home/hassner/projects/cnn_agegender/ https://gist.github.com/GilLevi/c9e99062283c719c03de<br />
+* Openface: https://cmusatyalab.github.io/openface/
+* dlib c++: http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html
+* Age and gender: http://www.openu.ac.il/home/hassner/projects/cnn_agegender/ https://gist.github.com/GilLevi/c9e99062283c719c03de
