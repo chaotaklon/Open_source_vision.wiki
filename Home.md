@@ -98,6 +98,7 @@ Hong Kong Deep Learning:<br />
 * Chat bot corpus: https://github.com/gunthercox/chatterbot-corpus
 * High-Resolution Image Inpainting: https://github.com/leehomyc/High-Res-Neural-Inpainting
 * Deep Learning Book: https://github.com/PaddlePaddle/book/
+* RNN tutorial: https://github.com/silicon-valley-data-science/RNN-Tutorial
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
