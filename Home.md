@@ -99,6 +99,7 @@ Hong Kong Deep Learning:<br />
 * High-Resolution Image Inpainting: https://github.com/leehomyc/High-Res-Neural-Inpainting
 * Deep Learning Book: https://github.com/PaddlePaddle/book/
 * RNN tutorial: https://github.com/silicon-valley-data-science/RNN-Tutorial
+* photo style transfer: https://github.com/luanfujun/deep-photo-styletransfer
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
@@ -107,3 +108,5 @@ Others:<br />
 * Openface: https://cmusatyalab.github.io/openface/
 * dlib c++: http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html
 * Age and gender: http://www.openu.ac.il/home/hassner/projects/cnn_agegender/ https://gist.github.com/GilLevi/c9e99062283c719c03de
+* OCR: https://github.com/ayman/textr
+* Chinese front generation: https://github.com/kaonashi-tyc/Rewrite
