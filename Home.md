@@ -100,6 +100,14 @@ Hong Kong Deep Learning:<br />
 * Deep Learning Book: https://github.com/PaddlePaddle/book/
 * RNN tutorial: https://github.com/silicon-valley-data-science/RNN-Tutorial
 * photo style transfer: https://github.com/luanfujun/deep-photo-styletransfer
+* Pytorch tutorial: https://github.com/yunjey/pytorch-tutorial/blob/master/README.md
+* Generative model: https://github.com/wiseodd/generative-models
+* Gen lyrics: https://github.com/tifoit/encore.ai
+* Every can be painter: https://github.com/alexjc/neural-doodle
+* Learn anytime anywhere: https://alcamy.org/?ref=producthunt
+* Audio synthesis and style transfer: https://dmitryulyanov.github.io/audio-texture-synthesis-and-style-transfer/
+* Cat papers: https://github.com/junyanz/CatPapers
+* Zebra GAN: https://github.com/junyanz/CycleGAN
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
