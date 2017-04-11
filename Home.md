@@ -108,6 +108,7 @@ Hong Kong Deep Learning:<br />
 * Audio synthesis and style transfer: https://dmitryulyanov.github.io/audio-texture-synthesis-and-style-transfer/
 * Cat papers: https://github.com/junyanz/CatPapers
 * Zebra GAN: https://github.com/junyanz/CycleGAN
+* Deep 3D Representations at High Resolutions: https://github.com/griegler/octnet
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
