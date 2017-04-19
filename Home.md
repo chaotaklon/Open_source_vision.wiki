@@ -109,6 +109,9 @@ Hong Kong Deep Learning:<br />
 * Cat papers: https://github.com/junyanz/CatPapers
 * Zebra GAN: https://github.com/junyanz/CycleGAN
 * Deep 3D Representations at High Resolutions: https://github.com/griegler/octnet
+* SearchQA: https://github.com/nyu-dl/SearchQA
+* Hybrid Code Networks: https://github.com/suriyadeepan/hcn
+* iNaturalist Competition: https://github.com/visipedia/inat_comp
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
