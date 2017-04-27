@@ -112,6 +112,11 @@ Hong Kong Deep Learning:<br />
 * SearchQA: https://github.com/nyu-dl/SearchQA
 * Hybrid Code Networks: https://github.com/suriyadeepan/hcn
 * iNaturalist Competition: https://github.com/visipedia/inat_comp
+* AI for Google's t-rex game: https://github.com/wagenaartje/neuraldino
+* Visual Chatbot: https://github.com/Cloud-CV/visual-chatbot
+* Recurrent Weighted Average (RWA): https://github.com/indiejoseph/tf-rwa-cell
+* The GAN Zoo: https://github.com/hindupuravinash/the-gan-zoo
+* TF Seq2Seq Chatbot: https://github.com/ml-hongkong/chatbot
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
