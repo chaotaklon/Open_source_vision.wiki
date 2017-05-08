@@ -117,6 +117,8 @@ Hong Kong Deep Learning:<br />
 * Recurrent Weighted Average (RWA): https://github.com/indiejoseph/tf-rwa-cell
 * The GAN Zoo: https://github.com/hindupuravinash/the-gan-zoo
 * TF Seq2Seq Chatbot: https://github.com/ml-hongkong/chatbot
+* Facebook PartAI: https://github.com/facebookresearch/ParlAI
+* 2D-3D-Semantics Data: https://github.com/alexsax/2D-3D-Semantics
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
