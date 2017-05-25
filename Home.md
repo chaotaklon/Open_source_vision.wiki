@@ -119,6 +119,13 @@ Hong Kong Deep Learning:<br />
 * TF Seq2Seq Chatbot: https://github.com/ml-hongkong/chatbot
 * Facebook PartAI: https://github.com/facebookresearch/ParlAI
 * 2D-3D-Semantics Data: https://github.com/alexsax/2D-3D-Semantics
+* AIXIjs is a JavaScript demo for running General Reinforcement Learning (RL):https://github.com/aslanides/aixijs
+* Deep Pill Finder: https://github.com/jmbanda/healthplusplus2016
+* AI-Assisted Isomorphic Application Engine for Embedded: https://github.com/Artificial-Engineering/lycheejs#quickstart
+* Snapshot Ensemble in Keras: https://github.com/titu1994/Snapshot-Ensembles
+* Sketch-RNN: A Generative Model for Vector Drawings: https://github.com/tensorflow/magenta/blob/master/magenta/models/sketch_rnn/README.md
+* Efficient Parallel Methods for Deep Reinforcement Learning: https://github.com/Alfredvc/paac
+
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
