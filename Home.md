@@ -119,7 +119,7 @@ Hong Kong Deep Learning:<br />
 * TF Seq2Seq Chatbot: https://github.com/ml-hongkong/chatbot
 * Facebook PartAI: https://github.com/facebookresearch/ParlAI
 * 2D-3D-Semantics Data: https://github.com/alexsax/2D-3D-Semantics
-* AIXIjs is a JavaScript demo for running General Reinforcement Learning (RL):https://github.com/aslanides/aixijs
+* AIXIjs is a JavaScript demo for running General Reinforcement Learning (RL): https://github.com/aslanides/aixijs
 * Deep Pill Finder: https://github.com/jmbanda/healthplusplus2016
 * AI-Assisted Isomorphic Application Engine for Embedded: https://github.com/Artificial-Engineering/lycheejs#quickstart
 * Snapshot Ensemble in Keras: https://github.com/titu1994/Snapshot-Ensembles
@@ -141,3 +141,4 @@ Others:<br />
 * Age and gender: http://www.openu.ac.il/home/hassner/projects/cnn_agegender/ https://gist.github.com/GilLevi/c9e99062283c719c03de
 * OCR: https://github.com/ayman/textr
 * Chinese front generation: https://github.com/kaonashi-tyc/Rewrite
+* Deep Learning Face Detection: https://github.com/guoyilin/FaceDetection_CNN
