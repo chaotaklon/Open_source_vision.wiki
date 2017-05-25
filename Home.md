@@ -125,7 +125,12 @@ Hong Kong Deep Learning:<br />
 * Snapshot Ensemble in Keras: https://github.com/titu1994/Snapshot-Ensembles
 * Sketch-RNN: A Generative Model for Vector Drawings: https://github.com/tensorflow/magenta/blob/master/magenta/models/sketch_rnn/README.md
 * Efficient Parallel Methods for Deep Reinforcement Learning: https://github.com/Alfredvc/paac
-
+* Visual Reasoning: https://github.com/facebookresearch/clevr-iep
+* pixel-wise annotations for fashion images: https://github.com/lemondan/HumanParsing-Dataset
+* sequence-to-sequence learning toolkit for Torch: https://github.com/facebookresearch/fairseq
+* ResNeXt: https://github.com/facebookresearch/ResNeXt
+* Dataset For Music Analysis: https://github.com/mdeff/fma
+* TensorFlow Best Practices: https://github.com/aicodes/tf-bestpractice
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
