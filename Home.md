@@ -140,6 +140,13 @@ Hong Kong Deep Learning:<br />
 * Language Modeling: https://github.com/okuchaiev/f-lm
 * Awesome Figures of Neural Networks: https://github.com/aonotas/neural-figures
 * Image augmentation: https://github.com/aleju/imgaug
+* Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information: https://github.com/mwydmuch/ViZDoom
+* AGI??: https://github.com/WalnutiQ/wAlnut
+* How to Train a GAN: https://github.com/soumith/ganhacks
+* End-to-End Learning for Negotiation Dialogues: https://github.com/facebookresearch/end-to-end-negotiator
+* Video Imagination from a Single Image: https://github.com/gitpub327/VideoImagination
+* Facebook bAbI dataset 10k: https://github.com/ml-hongkong/resources/blob/master/babi.md
+* stock2vec: https://github.com/ml-hongkong/stock2vec
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
