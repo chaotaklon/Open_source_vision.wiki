@@ -8,6 +8,7 @@ Source:<br />
 * Facebook Hong Kong Deep Learning
 * CUHK IE Media lab: http://mmlab.ie.cuhk.edu.hk/index.html
 * CUHK EE Prof. Wang http://www.ee.cuhk.edu.hk/~xgwang/
+* Awesome RL: https://github.com/aikorea/awesome-rl
 
 =================================================
 
@@ -131,6 +132,14 @@ Hong Kong Deep Learning:<br />
 * ResNeXt: https://github.com/facebookresearch/ResNeXt
 * Dataset For Music Analysis: https://github.com/mdeff/fma
 * TensorFlow Best Practices: https://github.com/aicodes/tf-bestpractice
+* Unsupervised deep learning using unlabelled videos on the web: https://github.com/pathak22/unsupervised-video
+* Character-Level language models: https://github.com/indiejoseph/chinese-char-rnn
+* code2doc: https://github.com/Avmb/code-docstring-corpus
+* xnor enhanced neural nets: https://github.com/hpi-xnor/BMXNet/blob/master/README.md
+* Deep generative models, variational inference: https://github.com/blei-lab/edward
+* Language Modeling: https://github.com/okuchaiev/f-lm
+* Awesome Figures of Neural Networks: https://github.com/aonotas/neural-figures
+* Image augmentation: https://github.com/aleju/imgaug
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
