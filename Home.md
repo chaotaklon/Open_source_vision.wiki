@@ -147,6 +147,11 @@ Hong Kong Deep Learning:<br />
 * Video Imagination from a Single Image: https://github.com/gitpub327/VideoImagination
 * Facebook bAbI dataset 10k: https://github.com/ml-hongkong/resources/blob/master/babi.md
 * stock2vec: https://github.com/ml-hongkong/stock2vec
+* Pytorch-Sketch-RNN: https://github.com/alexis-jacq/Pytorch-Sketch-RNN
+* 基于多搜索引擎和深度学习技术的自动问答: https://github.com/SnakeHacker/QA-Snake
+* DeepLearningFlappyBird: https://github.com/yenchenlin/DeepLearningFlappyBird
+* Action Recognition using Visual Attention: https://github.com/kracwarlock/action-recognition-visual-attention
+* µniverse: RL environments for HTML5 games: https://github.com/unixpickle/muniverse
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
