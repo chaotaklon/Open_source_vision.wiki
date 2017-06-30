@@ -152,6 +152,8 @@ Hong Kong Deep Learning:<br />
 * DeepLearningFlappyBird: https://github.com/yenchenlin/DeepLearningFlappyBird
 * Action Recognition using Visual Attention: https://github.com/kracwarlock/action-recognition-visual-attention
 * µniverse: RL environments for HTML5 games: https://github.com/unixpickle/muniverse
+* MobileID: Face Model Compression by Distilling Knowledge from Neurons: https://github.com/liuziwei7/mobile-id
+* Unsupervised Image to Image Translation with GAN: https://github.com/zsdonghao/Unsup-Im2Im
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
