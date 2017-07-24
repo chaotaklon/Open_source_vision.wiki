@@ -154,6 +154,23 @@ Hong Kong Deep Learning:<br />
 * µniverse: RL environments for HTML5 games: https://github.com/unixpickle/muniverse
 * MobileID: Face Model Compression by Distilling Knowledge from Neurons: https://github.com/liuziwei7/mobile-id
 * Unsupervised Image to Image Translation with GAN: https://github.com/zsdonghao/Unsup-Im2Im
+* Dual Path Networks: https://github.com/cypw/DPNs
+* Essential Cheat Sheets: https://github.com/kailashahirwar/cheatsheets-ai
+* sentence embeddings: https://github.com/facebookresearch/InferSent
+* Pointer networks: https://github.com/zygmuntz/pointer-networks-experiments
+* Recurrent Additive Networks (RAN): https://github.com/indiejoseph/tf-ran-cell
+* Iterative Pruning: https://github.com/garion9013/impl-pruning-TF
+* Tensorflow iOS ObjectDetection: https://github.com/JieHe96/iOS_Tensorflow_ObjectDetection_Example
+* Deep Value Network: https://github.com/gyglim/dvn
+* Recurrent Neural Networks Tutorial: https://github.com/silicon-valley-data-science/RNN-Tutorial
+* Stock Trading: https://github.com/kh-kim/stock_market_reinforcement_learning
+* FeUdal Networks: https://github.com/dmakian/feudal_networks
+* Visual Dialog: https://github.com/batra-mlp-lab/visdial
+* Image classification with synthetic gradient: https://github.com/vyraun/DNI-tensorflow
+* Visualizations for machine learning datasets: https://github.com/pair-code/facets
+* Tensorflow implementation of the SRGAN: https://github.com/brade31919/SRGAN-tensorflow
+* Relational Networks and a VQA: https://github.com/gitlimlab/Relation-Network-Tensorflow
+* Relational Networks: https://github.com/kimhc6028/relational-networks
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
