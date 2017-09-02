@@ -171,6 +171,19 @@ Hong Kong Deep Learning:<br />
 * Tensorflow implementation of the SRGAN: https://github.com/brade31919/SRGAN-tensorflow
 * Relational Networks and a VQA: https://github.com/gitlimlab/Relation-Network-Tensorflow
 * Relational Networks: https://github.com/kimhc6028/relational-networks
+* evaluating reinforcement learning algorithms: https://github.com/rll/rllab
+* training RL systems from John Schulman's lecture: https://github.com/williamFalcon/DeepRLHacks
+* Poincaré Embedding: https://github.com/TatsuyaShirakawa/poincare-embedding
+* Collection of generative models: https://github.com/hwalsuklee/tensorflow-generative-model-collections
+* five video classification methods: https://github.com/harvitronix/five-video-classification-methods
+* Chinese Named Entity Recognition: https://github.com/crownpku/Information-Extraction-Chinese
+* Face Data Augmentation: https://github.com/iacopomasi/face_specific_augm
+* Video Object Segmentation: https://github.com/scaelles/OSVOS-TensorFlow
+* OpenData in insurance: https://github.com/Samurais/insuranceqa-corpus-zh
+* Image augmentation: https://github.com/mdbloice/Augmentor
+* transformation-invariant pooling: https://github.com/dlaptev/TI-pooling
+* TensorFlow tutorials and best practices: https://github.com/vahidk/EffectiveTensorflow
+
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
