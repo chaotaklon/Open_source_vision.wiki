@@ -183,7 +183,14 @@ Hong Kong Deep Learning:<br />
 * Image augmentation: https://github.com/mdbloice/Augmentor
 * transformation-invariant pooling: https://github.com/dlaptev/TI-pooling
 * TensorFlow tutorials and best practices: https://github.com/vahidk/EffectiveTensorflow
-
+* A TensorBoard plugin for visualizing arbitrary tensors: https://github.com/chrisranderson/beholder
+* A Deep Learning toolkit based on iOS: https://github.com/amazingyyc/Brouhaha
+* pyTorch: https://github.com/marcoleewow/Find-Optimal-Space-Embedding-for-Trees
+* StarCraft II Learning Environment: https://github.com/deepmind/pysc2
+* Google's Tacotron: https://github.com/barronalex/Tacotron
+* Photographic Image Synthesis: https://github.com/CQFIO/PhotographicImageSynthesis
+* learning by association: https://github.com/haeusser/learning_by_association
+* neural network for the mobile platform: https://github.com/Tencent/ncnn
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
