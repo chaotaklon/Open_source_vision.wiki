@@ -191,6 +191,13 @@ Hong Kong Deep Learning:<br />
 * Photographic Image Synthesis: https://github.com/CQFIO/PhotographicImageSynthesis
 * learning by association: https://github.com/haeusser/learning_by_association
 * neural network for the mobile platform: https://github.com/Tencent/ncnn
+* Game Agent Framework: https://github.com/SerpentAI/SerpentAI
+* Reinforcement learning environments with musculoskeletal: https://github.com/stanfordnmbl/osim-rl
+* Automatic Image Cropping: https://github.com/wuhuikai/TF-A2RL
+* any TensorFlow model in a single line: https://github.com/ajbouh/tfi
+* TensorFlow Agents: https://github.com/tensorflow/agents
+* book "Deep Learning with Python": https://github.com/fchollet/deep-learning-with-python-notebooks
+* Tensorflow wrapper for DataFrames on Apache Spark: https://github.com/databricks/tensorframes
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
