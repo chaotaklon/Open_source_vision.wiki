@@ -198,6 +198,16 @@ Hong Kong Deep Learning:<br />
 * TensorFlow Agents: https://github.com/tensorflow/agents
 * book "Deep Learning with Python": https://github.com/fchollet/deep-learning-with-python-notebooks
 * Tensorflow wrapper for DataFrames on Apache Spark: https://github.com/databricks/tensorframes
+* Lattice methods in TensorFlow: https://github.com/tensorflow/lattice
+* Distributed training framework for TensorFlow: https://github.com/uber/horovod
+* state of the art Reinforcement Learning algorithms: https://github.com/NervanaSystems/coach
+* StackGAN-v2: https://github.com/hanzhanggit/StackGAN-v2
+* Progressive Growing of GANs for Improved Quality: https://github.com/tkarras/progressive_growing_of_gans
+* two-level RCN model: https://github.com/vicariousinc/science_rcn
+* Synthetic Gradients for PyTorch: https://github.com/koz4k/dni-pytorch
+* DiracNets: https://github.com/szagoruyko/diracnets/blob/master/README.md
+* make Ascii Art by Deep Learing: https://github.com/OsciiArt/DeepAA
+
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
