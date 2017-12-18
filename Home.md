@@ -207,6 +207,8 @@ Hong Kong Deep Learning:<br />
 * Synthetic Gradients for PyTorch: https://github.com/koz4k/dni-pytorch
 * DiracNets: https://github.com/szagoruyko/diracnets/blob/master/README.md
 * make Ascii Art by Deep Learing: https://github.com/OsciiArt/DeepAA
+* CondenseNet: Light weighted CNN for mobile devices: https://github.com/ShichenLiu/CondenseNet
+* GAN Timeline: https://github.com/dongb5/GAN-Timeline/blob/master/README.md
 
 
 CUHK IE Media lab:<br />
