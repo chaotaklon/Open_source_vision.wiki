@@ -213,6 +213,7 @@ Hong Kong Deep Learning:<br />
 * Naive Bayes implementation with digit recognition: https://github.com/r9y9/naive_bayes
 * corpus of Chinese abbreviation: https://github.com/lancopku/Chinese-abbreviation-dataset
 * style2paints: https://github.com/lllyasviel/style2paints/blob/master/README.md
+* simple GAN: https://github.com/kvfrans/generative-adversial
 
 
 CUHK IE Media lab:<br />
