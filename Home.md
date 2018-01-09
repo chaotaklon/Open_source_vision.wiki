@@ -209,6 +209,10 @@ Hong Kong Deep Learning:<br />
 * make Ascii Art by Deep Learing: https://github.com/OsciiArt/DeepAA
 * CondenseNet: Light weighted CNN for mobile devices: https://github.com/ShichenLiu/CondenseNet
 * GAN Timeline: https://github.com/dongb5/GAN-Timeline/blob/master/README.md
+* Uber's genetic algorithm for RL: https://github.com/unixpickle/uber-ga
+* Naive Bayes implementation with digit recognition: https://github.com/r9y9/naive_bayes
+* corpus of Chinese abbreviation: https://github.com/lancopku/Chinese-abbreviation-dataset
+* style2paints: https://github.com/lllyasviel/style2paints/blob/master/README.md
 
 
 CUHK IE Media lab:<br />
