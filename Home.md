@@ -227,3 +227,4 @@ Others:<br />
 * Deep Learning Face Detection: https://github.com/guoyilin/FaceDetection_CNN
 * simple GAN: https://github.com/kvfrans/generative-adversial
 * simple Variational autoencoder: https://github.com/kvfrans/variational-autoencoder
+* Nvidia pix2pix: https://github.com/NVIDIA/pix2pixHD
