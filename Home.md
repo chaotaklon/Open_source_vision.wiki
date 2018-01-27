@@ -213,6 +213,11 @@ Hong Kong Deep Learning:<br />
 * Naive Bayes implementation with digit recognition: https://github.com/r9y9/naive_bayes
 * corpus of Chinese abbreviation: https://github.com/lancopku/Chinese-abbreviation-dataset
 * style2paints: https://github.com/lllyasviel/style2paints/blob/master/README.md
+* FAIR's Mask R-CNN and RetinaNet: https://github.com/facebookresearch/Detectron
+* Learning embeddings for classification: https://github.com/facebookresearch/StarSpace
+* Adversarial Examples for Evaluating Reading Comprehension Systems: https://github.com/robinjia/adversarial-squad
+* Automatic Training of MCMC Samplers: https://github.com/brain-research/l2hmc
+* A3C PyTorch: https://github.com/dgriff777/a3c_continuous
 
 
 CUHK IE Media lab:<br />
