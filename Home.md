@@ -218,6 +218,7 @@ Hong Kong Deep Learning:<br />
 * Adversarial Examples for Evaluating Reading Comprehension Systems: https://github.com/robinjia/adversarial-squad
 * Automatic Training of MCMC Samplers: https://github.com/brain-research/l2hmc
 * A3C PyTorch: https://github.com/dgriff777/a3c_continuous
+* Poincare embedding: https://github.com/facebookresearch/poincare-embeddings
 
 
 CUHK IE Media lab:<br />
