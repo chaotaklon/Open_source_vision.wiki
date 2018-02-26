@@ -219,6 +219,7 @@ Hong Kong Deep Learning:<br />
 * Automatic Training of MCMC Samplers: https://github.com/brain-research/l2hmc
 * A3C PyTorch: https://github.com/dgriff777/a3c_continuous
 * Poincare embedding: https://github.com/facebookresearch/poincare-embeddings
+* Dynamic_Neural_Manifold: https://github.com/Miej/Dynamic_Neural_Manifold
 
 
 CUHK IE Media lab:<br />
