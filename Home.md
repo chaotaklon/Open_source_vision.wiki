@@ -220,6 +220,9 @@ Hong Kong Deep Learning:<br />
 * A3C PyTorch: https://github.com/dgriff777/a3c_continuous
 * Poincare embedding: https://github.com/facebookresearch/poincare-embeddings
 * Dynamic_Neural_Manifold: https://github.com/Miej/Dynamic_Neural_Manifold
+* GAN for Photorealistic and Identity: https://github.com/HRLTY/TP-GAN
+* CipherGAN: https://github.com/for-ai/CipherGAN
+* Benchmarks and Temporal Convolutional Networks: https://github.com/locuslab/TCN
 
 
 CUHK IE Media lab:<br />
