@@ -223,6 +223,7 @@ Hong Kong Deep Learning:<br />
 * GAN for Photorealistic and Identity: https://github.com/HRLTY/TP-GAN
 * CipherGAN: https://github.com/for-ai/CipherGAN
 * Benchmarks and Temporal Convolutional Networks: https://github.com/locuslab/TCN
+* Multilingual Unsupervised or Supervised word Embeddings: https://github.com/facebookresearch/MUSE#ground-truth-bilingual-dictionaries
 
 
 CUHK IE Media lab:<br />
