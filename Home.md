@@ -224,6 +224,11 @@ Hong Kong Deep Learning:<br />
 * CipherGAN: https://github.com/for-ai/CipherGAN
 * Benchmarks and Temporal Convolutional Networks: https://github.com/locuslab/TCN
 * Multilingual Unsupervised or Supervised word Embeddings: https://github.com/facebookresearch/MUSE#ground-truth-bilingual-dictionaries
+* SpaceX Falcon 9: https://github.com/arex18/rocket-lander
+* Chinese Word Vectors: https://github.com/Embedding/Chinese-Word-Vectors
+* Deep Painterly Harmonization: https://github.com/luanfujun/deep-painterly-harmonization
+* Augmented Random Search: https://github.com/modestyachts/ARS
+* Learning-to-See-in-the-Dark: https://github.com/cchen156/Learning-to-See-in-the-Dark
 
 
 CUHK IE Media lab:<br />
