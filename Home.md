@@ -229,6 +229,8 @@ Hong Kong Deep Learning:<br />
 * Deep Painterly Harmonization: https://github.com/luanfujun/deep-painterly-harmonization
 * Augmented Random Search: https://github.com/modestyachts/ARS
 * Learning-to-See-in-the-Dark: https://github.com/cchen156/Learning-to-See-in-the-Dark
+* Music database: https://github.com/chrisdonahue/nesmdb
+* Fast deep net: https://github.com/mitdbg/fastdeepnets
 
 
 CUHK IE Media lab:<br />
