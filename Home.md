@@ -231,6 +231,8 @@ Hong Kong Deep Learning:<br />
 * Learning-to-See-in-the-Dark: https://github.com/cchen156/Learning-to-See-in-the-Dark
 * Music database: https://github.com/chrisdonahue/nesmdb
 * Fast deep net: https://github.com/mitdbg/fastdeepnets
+* gradient-checkpointing: https://github.com/openai/gradient-checkpointing
+* Full World Models Implementation: https://github.com/AdeelMufti/WorldModels
 
 
 CUHK IE Media lab:<br />
