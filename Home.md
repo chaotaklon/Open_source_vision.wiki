@@ -233,7 +233,7 @@ Hong Kong Deep Learning:<br />
 * Fast deep net: https://github.com/mitdbg/fastdeepnets
 * gradient-checkpointing: https://github.com/openai/gradient-checkpointing
 * Full World Models Implementation: https://github.com/AdeelMufti/WorldModels
-
+* State of the art: https://paperswithcode.com/sota?fbclid=IwAR1Rdpnx2Uazou_3gnzOcfYhq1zOlfW6W9RngR2hl42ND1KOl9nKqT0Ij-U
 
 CUHK IE Media lab:<br />
 * Deep Fashion: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
