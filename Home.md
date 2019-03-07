@@ -248,3 +248,7 @@ Others:<br />
 * simple GAN: https://github.com/kvfrans/generative-adversial
 * simple Variational autoencoder: https://github.com/kvfrans/variational-autoencoder
 * Nvidia pix2pix: https://github.com/NVIDIA/pix2pixHD
+
+Provided by readers:<br />
+* Neural network layer saturation visualization: https://github.com/delve-team/delve
+* Facial expression recognition as a PyPI library: https://github.com/justinshenk/fer
